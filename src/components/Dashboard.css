@@ -1,0 +1,150 @@
+.dashboard-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.dashboard-header h2 {
+  color: #2c3e50;
+  margin: 0;
+}
+
+.logout-button {
+  background-color: transparent;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.logout-button:hover {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.dashboard-actions {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.create-new-button {
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1em;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(46, 204, 113, 0.2);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.create-new-button:hover {
+  background-color: #27ae60;
+  transform: translateY(-2px);
+}
+
+.programs-list h3 {
+  color: #34495e;
+  margin-bottom: 20px;
+}
+
+.no-programs {
+  text-align: center;
+  color: #7f8c8d;
+  font-style: italic;
+  padding: 40px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.program-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.program-card {
+  background-color: white;
+  border: 1px solid #e0e6ed;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.program-card-date {
+  color: #7f8c8d;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #f1f2f6;
+  padding-bottom: 8px;
+}
+
+.program-card-details {
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.program-card-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.view-program-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  flex-grow: 1;
+  transition: background-color 0.2s;
+}
+
+.view-program-btn:hover {
+  background-color: #2980b9;
+}
+
+.delete-program-btn {
+  background-color: transparent;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-program-btn:hover {
+  background-color: #e74c3c;
+  color: white;
+}
